@@ -1,6 +1,6 @@
 # KodeKloud Labs Reference Guides
 
-This repository contains PDF notes and reference guides created while working through KodeKloud hands-on labs. Use them for a quick review before interviews or to refresh concepts, revisit the labs for practical exercises.
+This repository contains PDF notes and reference guides created while working through KodeKloud hands-on labs. Use them for interview preparation, concept reviews and quick reference while revisiting the practical exercises.
 
 ## Contents
 
@@ -8,6 +8,8 @@ This repository contains PDF notes and reference guides created while working th
 
 - [Docker Basic Commands](./Docker%20with%20Hands-on%20Labs/Docker%20Basic%20Commands%20Lab/Docker%20Basic%20Commands%20Lab.pdf)
 - [Docker Environment Variables](./Docker%20with%20Hands-on%20Labs/Docker%20Environment%20Variables/Docker%20Environment%20Variables%20Lab%20Reference%20Guide.pdf)
+- [Docker Images](./Docker%20with%20Hands-on%20Labs/Docker%20Images/Docker%20Images%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
+- [Docker Networking](./Docker%20with%20Hands-on%20Labs/Docker%20Networking/Docker%20Networking%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
 - [Docker Run and Port Mapping](./Docker%20with%20Hands-on%20Labs/Docker%20Run/Docker%20Run%20%26%20Port%20Mapping%20Lab%20Reference%20Guide.pdf)
 
 ### Linux Administration Labs

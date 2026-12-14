@@ -7,10 +7,14 @@ This repository contains PDF notes and reference guides created while working th
 ### Docker Labs
 
 - [Docker Basic Commands](./Docker%20with%20Hands-on%20Labs/Docker%20Basic%20Commands%20Lab/Docker%20Basic%20Commands%20Lab.pdf)
+- [Docker CMD and ENTRYPOINT](./Docker%20with%20Hands-on%20Labs/Docker%20CMD%20%26%20ENTRYPOINT/Docker%20CMD%20%26%20ENTRYPOINT%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
+- [Docker Compose](./Docker%20with%20Hands-on%20Labs/Docker%20Compose/Docker%20Compose%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
 - [Docker Environment Variables](./Docker%20with%20Hands-on%20Labs/Docker%20Environment%20Variables/Docker%20Environment%20Variables%20Lab%20Reference%20Guide.pdf)
 - [Docker Images](./Docker%20with%20Hands-on%20Labs/Docker%20Images/Docker%20Images%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
 - [Docker Networking](./Docker%20with%20Hands-on%20Labs/Docker%20Networking/Docker%20Networking%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
+- [Docker Registry](./Docker%20with%20Hands-on%20Labs/Docker%20Registry/Docker%20Registry%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
 - [Docker Run and Port Mapping](./Docker%20with%20Hands-on%20Labs/Docker%20Run/Docker%20Run%20%26%20Port%20Mapping%20Lab%20Reference%20Guide.pdf)
+- [Docker Storage](./Docker%20with%20Hands-on%20Labs/Docker%20Storage/Docker%20Storage%20Lab%20%26%20Interview%20Reference%20Guide.pdf)
 
 ### Linux Administration Labs
 
